@@ -1,10 +1,16 @@
 # atlas-128-astralay
 
-Screen-reader-first 16-tap delay and rhythmic glitch generator
+**Sixteen ghosts** · Scatter and drop individual echoes.
+
+![Atlas 128 Sixteen ghosts CLAP editor with Jitter, Skip, Regen and Blend controls](docs/screenshot.png)
+
+[More in Delay and echo](https://github.com/offlineartisan/gedk-atlas#delay-and-echo) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [ironcross32/astralay](https://github.com/ironcross32/astralay) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Screen-reader-first 16-tap delay and rhythmic glitch generator
 
 ## Download (Linux & macOS CLAP)
 
