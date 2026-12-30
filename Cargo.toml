@@ -1,6 +1,6 @@
 [package]
 name = "atlas-128-astralay"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Screen-reader-first 16-tap delay and rhythmic glitch generator"
